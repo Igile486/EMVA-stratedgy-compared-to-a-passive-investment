@@ -1,0 +1,1 @@
+# EMVA-stratedgy-compared-to-a-passive-investment
